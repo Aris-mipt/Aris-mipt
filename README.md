@@ -1,4 +1,9 @@
-## Hi there 👋
+### Aris-mipt | CS & Math Student
+
+- **Фокус:** Алгоритмы, олимпиадная математика, локальные LLM и ИИ-агенты
+- **Стек:** `Python` `Ollama` `SQLite` `Git`
+- **Цель:** ФПМИ МФТИ / ИИ-разработка
+
 
 <!--
 **Aris-mipt/Aris-mipt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
