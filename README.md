@@ -4,6 +4,7 @@
 - **Стек:** `Python` `Ollama` `SQLite` `Git`
 - **Цель:** ФПМИ МФТИ / ИИ-разработка
 
+> **Note:** Проект создан в формате AI-assisted разработки: архитектура, тестирование и логика — мои, генерация базовой обвязки и рефакторинг — при поддержке ИИ-ментора.
 
 <!--
 **Aris-mipt/Aris-mipt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
